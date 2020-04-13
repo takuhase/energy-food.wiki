@@ -1,0 +1,1 @@
+You can find [this document](https://github.com/takuhase/energy-food/issues/1#issue-598683018) for better understanding.
